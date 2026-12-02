@@ -143,3 +143,7 @@ details.help .line .nm { font-weight: 650; } details.help .line .who { color: va
 @media (max-width: 760px) { nav .wrap { overflow: visible; } nav .brand span { display: inline; } nav .navbtn { display: block; }
   nav .links { display: none; position: absolute; left: 0; right: 0; top: 100%; margin: 0; flex-direction: column; gap: 0; padding: 4px 16px 12px; background: #000; border-bottom: 1px solid var(--line); white-space: normal; }
   nav.open .links { display: flex; } nav .links a { padding: 13px 0; font-size: 16px; border-bottom: 1px solid var(--line); } nav .links a.here { border-bottom-color: var(--line); color: var(--violet); } }
+.hero .updates { margin: 22px auto 0; max-width: 640px; padding: 10px 16px; border: 1px solid var(--violet); border-radius: 10px; background: rgba(139, 63, 224, .14); }
+.hero .updates b { display: block; color: #fff; font-size: clamp(16px, 2.4vw, 19px); letter-spacing: .04em; }
+.hero .updates span { display: block; margin-top: 4px; font-size: 14px; color: #cfc6e6; }
+.hero .updates a { color: #e6dcff; }
