@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top pay, and who owns a business</title>
+<meta name="description" content="New federal and state rules and laws since November 19, 2026, sorted by who each one helps, with the last day to answer and who to turn to.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+  :root { --paper: #0b0d14; --surface: #12151f; --ink: #e9e7e1; --ink-soft: #9aa3b5; --line: #232838; --line-strong: #323a4e; --accent: #85a6ec; --accent-soft: #1b2540;
+          --verified: #5cc3a3; --caution: #e0a35c; --font-display: "Fraunces", Georgia, serif; --font-body: "IBM Plex Sans", system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-body); line-height: 1.5; }
+  a { color: var(--accent); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 16px; }
+  nav { border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 18px; min-height: 52px; padding-top: 10px; padding-bottom: 10px; font-size: 14px; }
+  nav .brand { color: var(--ink); text-decoration: none; }
+  nav .brand b { font-weight: 600; letter-spacing: .04em; }
+  nav .brand span { color: var(--ink-soft); margin-left: 6px; }
+  nav .links a { margin-right: 18px; text-decoration: none; color: var(--ink-soft); }
+  nav .links a:hover { color: var(--ink); }
+  header { padding: 56px 0 28px; }
+  h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(30px, 5vw, 46px); line-height: 1.12; margin: 0 0 14px; }
+  .lead { font-size: 18px; color: var(--ink-soft); max-width: 640px; margin: 0; }
+  .counts { display: flex; flex-wrap: wrap; gap: 28px; margin: 26px 0 0; padding: 0; list-style: none; }
+  .counts li { font-size: 14px; color: var(--ink-soft); }
+  .counts b { display: block; font-family: var(--font-display); font-size: 26px; color: var(--ink); font-weight: 600; }
+  .go { display: inline-block; margin-top: 28px; padding: 12px 20px; background: var(--accent); color: #0b0d14; border-radius: 8px; text-decoration: none; font-weight: 600; }
+  .go:hover { filter: brightness(1.08); }
+  h2 { font-family: var(--font-display); font-weight: 600; font-size: 24px; margin: 40px 0 6px; }
+  .sub { color: var(--ink-soft); margin: 0 0 18px; }
+  .tabs { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  .tab { display: block; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--ink); }
+  .tab:hover { border-color: var(--line-strong); background: var(--accent-soft); }
+  .tab h3 { margin: 0 0 4px; font-size: 17px; font-weight: 600; }
+  .tab h3 span { color: var(--accent); font-weight: 500; font-size: 14px; margin-left: 8px; }
+  .tab p { margin: 0; color: var(--ink-soft); font-size: 15px; }
+  .rules { margin: 0; padding-left: 20px; color: var(--ink-soft); }
+  .rules li { margin: 6px 0; }
+  .rules b { color: var(--ink); }
+  footer { margin-top: 56px; padding: 24px 0 48px; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 14px; }
+  @media (min-width: 700px) { .tabs { grid-template-columns: 1fr 1fr; } }
+
+  .note { color: var(--ink-soft); font-size: 15px; max-width: 700px; }
+  .picks { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 14px 0 0; font-size: 14px; color: var(--ink-soft); }
+  .pick { padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--accent); text-decoration: none; font-variant-numeric: tabular-nums; }
+  .pick:hover { background: var(--accent-soft); }
+  .pick.on { background: var(--accent); color: #0b0d14; border-color: var(--accent); font-weight: 600; }
+  .facts { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 22px 0 0; padding: 0; list-style: none; }
+  .facts li { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; color: var(--ink-soft); font-size: 14px; }
+  .facts b { display: block; font-family: var(--font-display); font-size: 24px; color: var(--ink); font-weight: 600; }
+  @media (min-width: 720px) { .facts { grid-template-columns: repeat(4, 1fr); } }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0 14px; }
+  .btn { font: inherit; font-size: 13px; font-weight: 500; padding: 6px 12px; border-radius: 8px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--accent); cursor: pointer; }
+  .btn:hover { background: var(--accent-soft); }
+  select.jump { font: inherit; font-size: 14px; padding: 7px 10px; border-radius: 8px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); max-width: 100%; flex: 1 1 260px; }
+  details.law { border: 1px solid var(--line); border-radius: 10px; background: var(--surface); margin: 8px 0; scroll-margin-top: 60px; }
+  details.law > summary { cursor: pointer; padding: 12px 16px; font-weight: 600; color: var(--ink); list-style-position: outside; margin-left: 18px; }
+  details.law > summary small { display: block; font-weight: 400; color: var(--ink-soft); font-size: 13px; margin-top: 2px; }
+  details.law[open] > summary { border-bottom: 1px solid var(--line); }
+  details.law > .in { padding: 4px 16px 14px; font-size: 15px; }
+  details.law details.law { background: transparent; }
+  details.law p, details.law li { color: var(--ink-soft); }
+  details.law b { color: var(--ink); }
+  details.law ul { padding-left: 20px; margin: 8px 0; }
+  details.law li { margin: 4px 0; }
+  .door { border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 0 8px 8px 0; padding: 10px 14px; margin: 12px 0; color: var(--ink); font-size: 15px; }
+  .door b { color: var(--ink); }
+  .scroll { overflow-x: auto; }
+  .scroll table { border-collapse: collapse; font-size: 14px; min-width: 520px; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 12px 6px 0; border-bottom: 1px solid var(--line); color: var(--ink-soft); }
+  th { color: var(--ink); font-weight: 600; }
+  @media print { details.law > .in { display: block !important; } .bar, nav, .picks { display: none !important; } }
+
+  .facts a { text-decoration: none; color: inherit; display: block; }
+  .facts li:hover { border-color: var(--accent); }
+  @media (min-width: 720px) { .facts { grid-template-columns: repeat(5, 1fr); } }
+  @media (max-width: 719px) { .facts { grid-template-columns: 1fr 1fr; } .facts li { padding: 10px 12px; } .facts li:last-child { grid-column: 1 / -1; } }
+  .draft { display: table; margin-bottom: 12px; border: 1px solid var(--caution); color: var(--caution); border-radius: 999px; padding: 3px 12px; font-size: 13px; }
+  details.group > summary { font-size: 17px; }
+  details.law > .in p { margin: 8px 0; }
+</style>
+</head>
+<body>
+<!-- pnbar: the Priority Nexus site menu -->
+<style>.pnbar{background:#000;border-bottom:1px solid #2a2140;font:14px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}.pnbar>div{max-width:1040px;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:16px;height:40px;overflow-x:auto;white-space:nowrap}.pnbar a{color:#a79fbd;text-decoration:none}.pnbar a:hover,.pnbar a.here{color:#ece8f5}.pnbar .b{display:flex;align-items:center;gap:8px;color:#ece8f5;font-weight:700;letter-spacing:.04em;margin-right:auto}.pnbar img{width:22px;height:22px;border-radius:5px}@media(max-width:640px){.pnbar .b span{display:none}}.pnbar .pm{display:none;margin-left:auto;font:inherit;font-weight:600;color:#ece8f5;background:rgba(139,63,224,.18);border:1px solid #2a2140;border-radius:8px;padding:4px 12px;cursor:pointer}@media(max-width:760px){.pnbar>div{flex-wrap:wrap;height:auto;min-height:40px;overflow:visible;white-space:normal;gap:0 16px}.pnbar .b{margin-right:0;padding:9px 0}.pnbar .b span{display:inline}.pnbar .pm{display:block}.pnbar>div>a:not(.b){display:none;width:calc(100vw - 32px);padding:12px 0;border-top:1px solid #2a2140;font-size:16px}.pnbar.open>div>a:not(.b){display:block}.pnbar a.here{color:#b06cf5}}</style>
+<div class="pnbar"><div><a class="b" href="https://prioritynexusllc.org/"><img src="https://prioritynexusllc.org/pn-logo.png" alt=""><span>People First</span></a><button class="pm" type="button" aria-expanded="false" onclick="var n=this.closest(`.pnbar`);this.setAttribute(`aria-expanded`,n.classList.toggle(`open`))">Menu</button><a href="https://prioritynexusllc.org/">Home</a><a href="https://prioritynexusllc.org/about/">About</a><a class="here" href="https://prioritynexusllc.org/projects/">Projects</a><a href="https://prioritynexusllc.org/when-a-limit-breaks/">Limit Breaks</a><a href="https://prioritynexusllc.org/predators/">Predators</a><a href="https://prioritynexusllc.org/resources/">Resources</a><a href="https://prioritynexusllc.org/accountability-check/">Accountability&nbsp;Check</a><a href="https://prioritynexusllc.org/contact/">Contact</a></div></div>
+<nav><div class="wrap">
+  <a class="brand" href="https://prioritynexusllc.org/PRIGH-Sky/"><b>PRIGH</b> <span>Public Record Institutional Governance &amp; Health</span></a>
+  <div class="links"><a href="https://prioritynexusllc.org/PRIGH-Sky/sky.html">Sky</a><a href="https://prioritynexusllc.org/PRIGH-Sky/check/">Accountability Check</a><a href="https://prioritynexusllc.org/PRIGH-Sky/sky.html?tab=method">Method</a><a href="https://github.com/PriorityNexusLLC/PRIGH-Sky">Code</a></div>
+</div></nav>
+
+<header><div class="wrap"><h1>Top pay, and who owns a business</h1><p class="lead">Two papers read closely. Both were printed November 19, 2026. Both are plans, not rules yet. Anyone may answer until January 19, 2027.</p></div></header><section><div class="wrap"><p class="note">Part of <a href="../">What changed since GTA 6</a>.</p>
+<h2>What companies tell about their bosses&#x27; pay</h2>
+<p><b>What it is:</b> Companies on the stock market must tell what they pay their top people, usually five or more. The stock market office (SEC) wants them to tell it for two: the chief executive and the head of finance.</p><details class="law" id="whose-pay-is-shown"><summary>Whose pay is shown</summary><div class="in"><p><b>Today:</b> Five or more</p><p><b>If it passes:</b> Two</p></div></details><details class="law" id="extras-like-private-use-of-the-company-plane"><summary>Extras, like private use of the company plane</summary><div class="in"><p><b>Today:</b> Listed from $10,000</p><p><b>If it passes:</b> Listed from $150,000</p></div></details><details class="law" id="guards-at-home-personal-trips-on-the-company-plane-for-safet"><summary>Guards at home, personal trips on the company plane for safety</summary><div class="in"><p><b>Today:</b> Counted as extras</p><p><b>If it passes:</b> The company may decide they are not</p></div></details><details class="law" id="boss-s-pay-next-to-a-typical-worker-s"><summary>Boss's pay next to a typical worker's</summary><div class="in"><p><b>Today:</b> All workers, here and abroad</p><p><b>If it passes:</b> Full-time U.S. workers only</p></div></details><details class="law" id="tables"><summary>Tables</summary><div class="in"><p><b>Today:</b> Six for most companies</p><p><b>If it passes:</b> Three</p></div></details><details class="law" id="stock-options-given-close-to-company-news"><summary>Stock options given close to company news</summary><div class="in"><p><b>Today:</b> Must be told</p><p><b>If it passes:</b> No longer told</p></div></details><details class="law" id="whether-pay-makes-the-company-take-risks"><summary>Whether pay makes the company take risks</summary><div class="in"><p><b>Today:</b> Must be told</p><p><b>If it passes:</b> No longer told</p></div></details>
+<details class="law" id="who-asked-from-the-paper-s-own-notes"><summary>Who asked, from the paper's own notes</summary><div class="in"><ul><li>For two people only: Business Roundtable, the National Association of Manufacturers, the Society for Corporate Governance and the law firm Davis Polk.</li><li>For only the chief executive, plus any officer on the board: the law firm Sullivan &amp; Cromwell.</li><li>For three people: the American Bar Association and the Chamber of Commerce.</li><li>For more people, not fewer: CFA Institute and the State Board of Administration of Florida, which runs state pension money.</li><li>To keep the extras in view: AFL-CIO, AFSCME, Public Citizen and others.</li></ul></div></details>
+<details class="law" id="what-the-office-itself-says"><summary>What the office itself says</summary><div class="in"><ul><li>Companies would save about $1.64 billion a year, about $244,000 each.</li><li>It could not put a dollar figure on what investors lose.</li><li>Investors would get less detail. Small investors may lose facts that big ones can get elsewhere.</li><li>Leaving out part-time and foreign workers would likely make the pay gap look smaller.</li><li>A second proposal from 2026 would excuse about 81 percent of companies, the smaller ones, from showing the pay gap at all. Together they hold 6.5 percent of the market's publicly held value.</li></ul><p><b>When:</b> January 1 after the rule is final. If it is final in 2027, that is January 1, 2028.</p><p><b>Where:</b> <a href="https://www.federalregister.gov/documents/2026/11/19/2026-23555/executive-compensation-disclosure-reform">the paper, 158 pages</a> · <a href="https://www.sec.gov/rules-regulations/public-comments/s7-2026-39">answers sent in</a> · file number S7-2026-39</p></div></details>
+<h2>Banks: who owns the business that opens an account</h2>
+<p><b>What it is:</b> A bank must check who owns a business that opens an account: anyone with 25 percent or more, and one person who runs it. It used to check again at every new account. Since February 13, 2026 an order lets it skip that. This would make the order permanent.</p><details class="law" id="when-owners-are-checked"><summary>When owners are checked</summary><div class="in"><p><b>Before February 13, 2026:</b> At every new account</p><p><b>Now, by order:</b> At the first account, then when facts raise doubt or the bank's own risk rules say so</p><p><b>If it passes:</b> The same as now, for good</p></div></details><details class="law" id="a-tax-number-itin-in-place-of-a-social-security-number"><summary>A tax number (ITIN) in place of a Social Security number</summary><div class="in"><p><b>Before February 13, 2026:</b> Accepted</p><p><b>Now, by order:</b> Accepted</p><p><b>If it passes:</b> Not accepted; a passport or other government photo ID still is</p></div></details><details class="law" id="asking-about-immigration-and-work-papers"><summary>Asking about immigration and work papers</summary><div class="in"><p><b>Before February 13, 2026:</b> Not named in the rule</p><p><b>Now, by order:</b> Not named in the rule</p><p><b>If it passes:</b> Named: a bank may ask when it sees risk</p></div></details><details class="law" id="where-the-facts-come-from"><summary>Where the facts come from</summary><div class="in"><p><b>Before February 13, 2026:</b> The person opening the account</p><p><b>Now, by order:</b> The person opening the account</p><p><b>If it passes:</b> Also from outside sources</p></div></details>
+<details class="law" id="read-closely"><summary>Read closely</summary><div class="in"><ul><li>It goes two ways: fewer repeat checks on businesses, stricter papers for some owners.</li><li>The bank checks that the owner is a real person. It does not have to check that the person really is the owner, unless something looks wrong. That is already so today.</li><li>The paper asks the public whether someone here lawfully could have only an ITIN and nothing else on its list.</li></ul><p><b>The piece beside it:</b> since August 14, 2026 it is final that U.S. companies do not report their owners to the government at all. Mainly foreign companies registered here still do. That leaves the bank's own check as a main place where a U.S. company's owners are written down. Neither list is open to the public.</p><p><b>When:</b> 90 days after the rule is final.</p><p><b>Where:</b> <a href="https://www.federalregister.gov/documents/2026/11/19/2026-23614/customer-due-diligence-requirements-for-covered-financial-institutions">the paper, 17 pages</a> · <a href="https://www.regulations.gov/commenton/FINCEN-2026-0298-0001">send an answer</a> · 36 answers counted by December 16 · <a href="https://www.federalregister.gov/documents/2026/08/14/2026-16576/beneficial-ownership-information-reporting-requirement-revision">the August rule</a> · <a href="https://www.fincen.gov/system/files/2026-02/FinCEN-Order-CCDExceptiveRelief.pdf">the February order</a></p></div></details>
+<h2>Side by side</h2>
+<ul><li>Both cut what is written down or shown about people at the top of companies. Both offices say the reason is less work for the companies and banks.</li><li>They come from two different offices. Nothing in either paper ties it to the other, or to the day it was printed.</li></ul>
+<h2>If you are named here</h2><p class="note">Send your answer to <a href="mailto:prighthesky@gmail.com">prighthesky@gmail.com</a>. It is posted in full, under your name, the day it arrives. If a record is wrong or we misread it, say which one. It is corrected with a dated note.</p><p class="note">Reviewed and approved by the founder on December 17, 2026. <a href="https://prioritynexusllc.org/investigations/">All investigation reports</a></p></div></section><footer><div class="wrap">Built December 17, 2026. A project of <a href="https://prioritynexusllc.org/">Priority Nexus LLC</a>. Not a verdict on anyone: a map of what was filed.<span class="visits"></span> This site counts visits and keeps nothing about the visitor, just the click.</div></footer>
+<script data-goatcounter="https://prioritynexusllc.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script>fetch("https://prioritynexusllc.goatcounter.com/counter/TOTAL.json").then(function(r){return r.ok?r.json():null}).then(function(j){if(!j)return;document.querySelectorAll(".visits").forEach(function(e){e.textContent=" · "+j.count+" visits."})}).catch(function(){})</script><script>(function(){if(document.getElementById("pnshare"))return;var b=document.createElement("button");b.id="pnshare";b.type="button";b.textContent="Share";b.title="Copy the link to this page";b.style.cssText="position:fixed;right:14px;bottom:14px;z-index:9999;font:600 14px system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#ece8f5;background:#2a1a4a;border:1px solid #6b4bb0;border-radius:999px;padding:9px 16px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.45)";function done(t){b.textContent=t;setTimeout(function(){b.textContent="Share"},2000)}function old(){var t=document.createElement("textarea");t.value=location.href;t.style.cssText="position:fixed;left:-999px";document.body.appendChild(t);t.select();var ok=false;try{ok=document.execCommand("copy")}catch(e){}t.remove();done(ok?"Link copied":"Copy failed")}b.onclick=function(){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){done("Link copied")},old)}else old()};document.body.appendChild(b)})()</script>
+<script>
+(function () {
+  function openTo(el) { for (var p = el; p; p = p.parentElement) if (p.tagName === 'DETAILS') p.open = true; el.scrollIntoView({ block: 'start' }); }
+  document.querySelectorAll('select.jump').forEach(function (s) {
+    s.addEventListener('change', function () { var el = document.getElementById(s.value); if (el) { openTo(el); history.replaceState(null, '', '#' + s.value); } s.selectedIndex = 0; });
+  });
+  document.querySelectorAll('[data-all]').forEach(function (b) {
+    b.addEventListener('click', function () { var on = b.getAttribute('data-all') === '1'; document.querySelectorAll('details.law').forEach(function (d) { d.open = on; }); });
+  });
+  if (location.hash.length > 1) { var el = document.getElementById(location.hash.slice(1)); if (el) openTo(el); }
+  window.addEventListener('beforeprint', function () { document.querySelectorAll('details.law').forEach(function (d) { d.open = true; }); });
+})();
+</script></body>
+</html>
