@@ -147,3 +147,7 @@ details.help .line .nm { font-weight: 650; } details.help .line .who { color: va
 .hero .updates b { display: block; color: #fff; font-size: clamp(16px, 2.4vw, 19px); letter-spacing: .04em; }
 .hero .updates span { display: block; margin-top: 4px; font-size: 14px; color: #cfc6e6; }
 .hero .updates a { color: #e6dcff; }
+details.fold { margin: 0 0 16px; }
+details.fold > summary { font-size: 20px; }
+details.fold > summary span { display: block; font-size: 15px; font-weight: 400; color: var(--muted); margin-top: 2px; }
+details.fold > .in { padding: 4px 16px 18px; }
