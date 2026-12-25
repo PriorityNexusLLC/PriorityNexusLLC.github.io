@@ -161,3 +161,12 @@ details.fold > .in { padding: 4px 16px 18px; }
 .hero .go .btn { color: #000; font-weight: 700; font-family: "Kristen ITC", "Mali", "Comic Sans MS", cursive; letter-spacing: .04em; font-size: 16px; }
 .hero .btn.solid.inv { background: #d4c8ec; border-color: #d4c8ec; }
 .hero .updates b { color: var(--ink); }
+
+/* Colors of 2026-12-25 (Josie): neon purple stays on links, on "Holding systems accountable" and on the three cores.
+   Buttons are two dark purples with off-white words. Titles and small labels that lead nowhere take a quiet purple. */
+.btn { border-color: #6b4bb0; }
+.btn.solid, .hero .go .btn.solid { background: #3a2470; border-color: #6b4bb0; color: var(--ink); }
+.hero .go .btn.solid.inv { background: #22143c; border-color: #6b4bb0; color: var(--ink); }
+.hero h1, .hero .h2nd, .hero .updates b, .hero .second, .today b, .card .tag, .feature .tag, .concepts .tag, .after .fl.a, .num { color: #9d8bd0; }
+.doors svg, .concept svg { stroke: #9d8bd0; }
+.hero .updates { border-color: #6b4bb0; background: rgba(58, 36, 112, .35); }
