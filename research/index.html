@@ -91,6 +91,11 @@ summary { cursor: pointer; }
 .rr details[open] > summary::before { content: "\2212"; }
 .rr details[open] > summary { border-bottom: 1px solid var(--line); }
 .rr details.part > summary { font-family: var(--head); font-size: 1.3rem; font-weight: 650; }
+/* Josie 2026-12-25: the report's title, the opening quote and the bold part titles take the quiet purple of the home page */
+h1, h2, .statement p, .rr details.part > summary { color: #9d8bd0; }
+.rr details b { color: #9d8bd0; }
+.counts b { color: #9d8bd0; }          /* Josie 2026-12-25: the counts at the top (pairs, patterns, sources) */          /* Josie 2026-12-25: the bold words inside the drop-downs */
+.statement p.who { color: var(--muted); }
 .rr details.sec { background: #0b0912; } .rr details.sec > summary { font-size: 1.02rem; font-weight: 650; }
 .rr details.pair { background: var(--bg); } .rr details.pair > summary { font-size: .98rem; font-weight: 600; padding: .7rem .9rem; }
 .rr .in { padding: .3rem 1rem .9rem; }

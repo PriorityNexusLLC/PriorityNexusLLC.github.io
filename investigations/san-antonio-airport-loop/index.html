@@ -82,6 +82,8 @@ summary { cursor: pointer; }
 details.fold { border: 1px solid var(--line); border-radius: 14px; background: var(--panel); margin: .7rem 0; scroll-margin-top: 70px; }
 details.fold > summary { cursor: pointer; padding: .9rem 1.2rem; min-height: 44px; list-style-position: outside; margin-left: 1.3rem; }
 details.fold > summary h2, details.fold > summary h3 { display: inline; font-size: 1.12rem; margin: 0; text-transform: none; letter-spacing: normal; color: var(--fg); }
+/* Josie 2026-12-25: the reports share one look: titles, drop-down titles and bold words inside the drop-downs in the quiet purple; links stay neon */
+h1, h2, details.fold > summary h2, details.fold > summary h3, details.fold .in b { color: #9d8bd0; }
 .folds { display: block; }
 details.fold > summary small { display: block; color: var(--muted); font-size: .92rem; margin-top: .15rem; }
 details.fold > summary:focus-visible, .foldbar button:focus-visible, .shut:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 8px; }
