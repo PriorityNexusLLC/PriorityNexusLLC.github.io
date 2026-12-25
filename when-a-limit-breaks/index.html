@@ -14,17 +14,17 @@
 <style>
 /* Layout: one reading column. Plain sentence first; the science's own words and the sources sit inside drop-downs. */
 :root {
-  --bg: #000000; --panel: #110e1a; --fg: #ece8f5; --muted: #a79fbd; --line: #2a2140;
+  --bg: #000000; --panel: #110e1a; --fg: #d4c8ec; --muted: #a79fbd; --line: #2a2140;
   --accent: #b06cf5; --accent-soft: #23183a; --warn: #e6b566; --warn-soft: #3a2e16; color-scheme: dark;
   --head: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --body: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --mono: ui-monospace, "Cascadia Mono", Consolas, Menlo, monospace;
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-  --bg: #000000; --panel: #110e1a; --fg: #ece8f5; --muted: #a79fbd; --line: #2a2140;
+  --bg: #000000; --panel: #110e1a; --fg: #d4c8ec; --muted: #a79fbd; --line: #2a2140;
   --accent: #b06cf5; --accent-soft: #23183a; --warn: #e6b566; --warn-soft: #3a2e16; color-scheme: dark } }
 :root[data-theme="dark"] {
-  --bg: #000000; --panel: #110e1a; --fg: #ece8f5; --muted: #a79fbd; --line: #2a2140;
+  --bg: #000000; --panel: #110e1a; --fg: #d4c8ec; --muted: #a79fbd; --line: #2a2140;
   --accent: #b06cf5; --accent-soft: #23183a; --warn: #e6b566; --warn-soft: #3a2e16; color-scheme: dark }
 body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 18px; line-height: 1.55; }
 .wrap { max-width: 46rem; margin: 0 auto; padding-block: 2rem 4rem;
@@ -95,10 +95,10 @@ input[type="search"], select { font: inherit; padding: 0.6rem 0.75rem; border: 1
 </style>
 <style>
 :root, :root[data-theme="dark"], :root[data-theme="light"] {
-  --bg: #000000; --panel: #110e1a; --fg: #ece8f5; --muted: #a79fbd; --line: #2a2140;
+  --bg: #000000; --panel: #110e1a; --fg: #d4c8ec; --muted: #a79fbd; --line: #2a2140;
   --accent: #b06cf5; --accent-soft: #23183a; --warn: #e6b566; --warn-soft: #3a2e16; color-scheme: dark }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-  --bg: #000000; --panel: #110e1a; --fg: #ece8f5; --muted: #a79fbd; --line: #2a2140;
+  --bg: #000000; --panel: #110e1a; --fg: #d4c8ec; --muted: #a79fbd; --line: #2a2140;
   --accent: #b06cf5; --accent-soft: #23183a; --warn: #e6b566; --warn-soft: #3a2e16 } }
 nav.pn { position: sticky; top: 0; z-index: 5; background: rgba(0, 0, 0, .88); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); font-size: 16px; }
 nav.pn .in { max-width: 1040px; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; gap: 18px; height: 56px; overflow-x: auto; }
@@ -405,6 +405,6 @@ $("limits").innerHTML = [
 </script>
 
 <div class="pnfoot">&copy; 2026 Priority Nexus LLC &middot; <i>Prioritizing Boundaries</i><span class="visits"></span> &middot; Found an error? <a href="/contact/">Tell us</a>. Corrections are dated and earlier versions stay available. <a href="https://github.com/PriorityNexusLLC">GitHub</a> &middot; Support the work, anonymously if you like: <a href="https://opencollective.com/priority-nexus">opencollective.com/priority-nexus</a>. This site counts visits and keeps nothing about the visitor, just the click.</div>
-<script data-goatcounter="https://prioritynexusllc.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script>fetch("https://prioritynexusllc.goatcounter.com/counter/TOTAL.json").then(function(r){return r.ok?r.json():null}).then(function(j){if(!j)return;document.querySelectorAll(".visits").forEach(function(e){e.textContent=" · "+j.count+" visits"})}).catch(function(){})</script><script>(function(){if(document.getElementById("pnshare"))return;var b=document.createElement("button");b.id="pnshare";b.type="button";b.textContent="Share";b.title="Copy the link to this page";b.style.cssText="position:fixed;right:14px;bottom:14px;z-index:9999;font:600 14px system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#ece8f5;background:#2a1a4a;border:1px solid #6b4bb0;border-radius:999px;padding:9px 16px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.45)";function done(t){b.textContent=t;setTimeout(function(){b.textContent="Share"},2000)}function old(){var t=document.createElement("textarea");t.value=location.href;t.style.cssText="position:fixed;left:-999px";document.body.appendChild(t);t.select();var ok=false;try{ok=document.execCommand("copy")}catch(e){}t.remove();done(ok?"Link copied":"Copy failed")}b.onclick=function(){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){done("Link copied")},old)}else old()};document.body.appendChild(b)})()</script>
+<script data-goatcounter="https://prioritynexusllc.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script>fetch("https://prioritynexusllc.goatcounter.com/counter/TOTAL.json").then(function(r){return r.ok?r.json():null}).then(function(j){if(!j)return;document.querySelectorAll(".visits").forEach(function(e){e.textContent=" · "+j.count+" visits"})}).catch(function(){})</script><script>(function(){if(document.getElementById("pnshare"))return;var b=document.createElement("button");b.id="pnshare";b.type="button";b.textContent="Share";b.title="Copy the link to this page";b.style.cssText="position:fixed;right:14px;bottom:14px;z-index:9999;font:600 14px system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#d4c8ec;background:#2a1a4a;border:1px solid #6b4bb0;border-radius:999px;padding:9px 16px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.45)";function done(t){b.textContent=t;setTimeout(function(){b.textContent="Share"},2000)}function old(){var t=document.createElement("textarea");t.value=location.href;t.style.cssText="position:fixed;left:-999px";document.body.appendChild(t);t.select();var ok=false;try{ok=document.execCommand("copy")}catch(e){}t.remove();done(ok?"Link copied":"Copy failed")}b.onclick=function(){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(function(){done("Link copied")},old)}else old()};document.body.appendChild(b)})()</script>
 </body>
 </html>
