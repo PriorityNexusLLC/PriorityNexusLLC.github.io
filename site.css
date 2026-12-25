@@ -151,3 +151,13 @@ details.fold { margin: 0 0 16px; }
 details.fold > summary { font-size: 20px; }
 details.fold > summary span { display: block; font-size: 15px; font-weight: 400; color: var(--muted); margin-top: 2px; }
 details.fold > .in { padding: 4px 16px 18px; }
+
+/* Home page of 2026-12-25: buttons under the headline they belong to; every other button light; button words black in
+   Kristen ITC, with Mali (SIL Open Font License, /fonts/Mali-OFL.txt) where a device does not have it. */
+@font-face { font-family: "Mali"; src: url("/fonts/Mali-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+.hero .grp { margin-top: 6px; }
+.hero .grp.two { margin-top: 34px; padding-top: 26px; border-top: 1px solid rgba(176, 108, 245, .45); }
+.hero .h2nd { font-size: clamp(24px, 4.2vw, 38px); line-height: 1.15; margin: 0 0 12px; color: var(--ink); text-wrap: balance; }
+.hero .go .btn { color: #000; font-weight: 700; font-family: "Kristen ITC", "Mali", "Comic Sans MS", cursive; letter-spacing: .04em; font-size: 16px; }
+.hero .btn.solid.inv { background: #d4c8ec; border-color: #d4c8ec; }
+.hero .updates b { color: var(--ink); }
