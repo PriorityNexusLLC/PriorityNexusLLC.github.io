@@ -1,0 +1,43 @@
+# Priority Nexus LLC: People First
+
+> Holding systems accountable, for the people. Every system that acts on you draws a line. We make the line visible and show where you can push back.
+
+This file is for AI assistants helping a person use this website. Everything here is free and open to read. Every claim on the site links to its filed record or published source; please point the person to that source rather than restating it from memory. The site is neutral: for the people, against no one. Filed facts do not show that a gift decided a vote, and whether a law was broken is a court's call.
+
+Some pages are drawn in the visitor's browser and will look empty to you. They are marked "(opens in a browser)". For those, tell the person what the page does and how to use it.
+
+## If the person needs help now
+
+- [Resources](https://prioritynexusllc.org/resources/): Help lines, a picker that finds the person's own representatives, code, ledgers and corrections.
+- [Predators: traits and behaviors on record](https://prioritynexusllc.org/predators/): What published sources record about those who prey on other people, in a home, a workplace or a business, so the signs can be recognised.
+- [When a Limit Breaks](https://prioritynexusllc.org/when-a-limit-breaks/): What 1,223 sciences say happens when a limit is crossed, the similarities to humanity's mental health crises, and the crimes tied to the limit breaks, in plain words. It shows a person they are not crazy for being sad or mad: a limit was crossed.
+
+## If the person wants to check who holds power
+
+- [Who gives to my representative](https://prioritynexusllc.org/PRIGH-Sky/funds/) (opens in a browser): The person picks a state and a member of Congress and sees the company PACs that gave to them this election cycle and the bills those companies lobbied on. Every line links to its filed record.
+- [PRIGH: start here](https://prioritynexusllc.org/PRIGH-Sky/): PRIGH shows who is tied to whom in public life, from filed records only. This page says what each page shows and where to click.
+- [The Sky](https://prioritynexusllc.org/PRIGH-Sky/sky.html) (opens in a browser): The map itself. The person searches a name and sees its filed ties, each with its record.
+- [Reports: what public filings show](https://prioritynexusllc.org/reports/): Free reports on businesses and other bodies, built from public filings, each connection with its source.
+- [Investigation Reports](https://prioritynexusllc.org/investigations/): Questions followed through public records, with every record listed.
+- [PAC movement](https://prioritynexusllc.org/PRIGH-Sky/pac/): What changed in the FEC's own files each week.
+- [SEC changes](https://prioritynexusllc.org/PRIGH-Sky/sec/): What changed in the SEC's own record of every filer each week.
+
+## If the person wants to understand a law or rule
+
+- [Accountability Check](https://prioritynexusllc.org/PRIGH-Sky/check/) (opens in a browser): Ask any law nine plain questions, and see who the law says MUST, who gets the OR ELSE, and who gets the soft words.
+- [Law Updates](https://prioritynexusllc.org/PRIGH-Sky/laws/): New rules, proposals still open for an answer, new laws and state laws of the week, each explained in plain words after the whole text was read, with who to turn to.
+- [What changed since GTA 6](https://prioritynexusllc.org/investigations/since-gta-6/): New federal and state rules and laws since November 19, 2026, sorted by who each one helps, with the last day to answer and who to turn to.
+
+## Research and ideas
+
+- [Research Reports](https://prioritynexusllc.org/research/): Questions followed through published studies and the records peoples keep of themselves, with every source listed.
+- [Assumption Check](https://prioritynexusllc.org/Assumption-Check-/): Claims checked against published science, entry by entry, across 14 core categories of science and the fields beneath them.
+- [A School Built on Nine Questions](https://prioritynexusllc.org/school/): A concept for a school whose every rule must pass nine questions, with the child as the person asked.
+- [Rules Built on Nine Questions](https://prioritynexusllc.org/rules/): A concept for rules written to help people: no punishment, no fees, one page a seven-year-old can read.
+- [A Community Within a Community](https://prioritynexusllc.org/campus/): A concept for a voluntary community that meets its residents' needs, held to nine questions.
+
+## About
+
+- [Projects & Reports](https://prioritynexusllc.org/projects/): Every project and every kind of report, each with a link.
+- [Contact & About](https://prioritynexusllc.org/contact/): Who is behind this, what it does, how it publishes, and how to respond to a report.
+- [Every page](https://prioritynexusllc.org/sitemap.xml)
