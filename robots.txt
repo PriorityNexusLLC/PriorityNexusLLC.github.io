@@ -1,0 +1,5 @@
+# Everyone is welcome here: people, search engines and AI readers.
+User-agent: *
+Allow: /
+
+Sitemap: https://prioritynexusllc.org/sitemap.xml
