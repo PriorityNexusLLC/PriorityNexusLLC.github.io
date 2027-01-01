@@ -144,3 +144,78 @@ Append-only record of what was added, edited, corrected, reviewed, deleted or pu
 | 2026-11-30 | Edited | Limit Breaks: crimes tied to each of the 21 breaks (87 crimes and findings, sources quoted) | 72915263307a | commit | 1a99df144700c71e |
 | 2026-11-30 | Published | Limit Breaks: published source for the time hierarchy theorem (Computational Complexity Theory) | af70d491025d | commit | 541671b2e0a330ff |
 | 2026-11-30 | Edited | Limit Breaks: studies on people, time and problem solving beside the time hierarchy theorem | 43e321469192 | commit | 39dc2bb1e0745b5d |
+| 2026-12-01 | Edited | Reports: today's list 2026-12-01 | 8bf0ee9cdf12 | commit | 703b8cb67374eeda |
+| 2026-12-02 | Edited | Reports: today's list 2026-12-02 | 1e0b5d0ae9f3 | commit | aa29521524267a2c |
+| 2026-12-02 | Edited | Resources picker: weekly refresh of the official lists, 2026-12-02 | 3ae567021f2c | commit | e9bfdc1a7d56e36f |
+| 2026-12-02 | Edited | Home page: Ongoing Updates. Daily & Weekly Reports. | bc92878b3dc7 | commit | 8198c8dd97fd233e |
+| 2026-12-03 | Edited | Reports: today's list 2026-12-03 | 039bef728ec9 | commit | 066404342a4731ff |
+| 2026-12-04 | Edited | About links to Contact; four help lines get tap-to-call links | 81b4ca4c0eab | commit | 668eb587e7ac77a6 |
+| 2026-12-04 | Edited | Projects: current count of names; nineteen states and D.C. | eb0bced2d836 | commit | 12849f2016822f36 |
+| 2026-12-04 | Corrected | Read-through fixes: footer links on seven pages, Reports note on the words after a name | aad735d8dbc9 | commit | 428628147a83e430 |
+| 2026-12-04 | Edited | Law counts read from the check's own index: Projects and Accountability Check agree with the check | 8fae1ff76d5e | commit | 2417c8da984b6854 |
+| 2026-12-04 | Edited | Projects: count of names read from the Sky site's last build | d2f05813a9ac | commit | 079e67d4000617fd |
+| 2026-12-04 | Published | When a Limit Breaks: Wikipedia checks and links are no longer shown; published sources only | da9b80004801 | commit | 5b8d83cb05fce657 |
+| 2026-12-04 | Edited | Campus: the kitchen story names the man's hunger first | c0230d62062e | commit | c88e11e5563beb29 |
+| 2026-12-04 | Deleted | Predators: two lifestyle lines removed; involuntary commitment named as being held against one's will, on Predators and Limit Breaks | 85c2cce4b00e | commit | fa455b8a932c66d0 |
+| 2026-12-04 | Edited | When a Limit Breaks: a line above each In crime block says a condition is not a crime | a9f60463339f | commit | 253482741f47dde3 |
+| 2026-12-04 | Edited | Reports: today's list 2026-12-04 | d2277e673d20 | commit | ab637e2ca944f6a0 |
+| 2026-12-05 | Edited | Reports: today's list 2026-12-05 | b314ed0fb8a7 | commit | 16935dc79d76004a |
+| 2026-12-06 | Edited | Reports: today's list 2026-12-06 | 1dec1547af22 | commit | 8f8bc748f6d1014b |
+| 2026-12-07 | Edited | Reports: today's list 2026-12-07 | e1039421f2ae | commit | 087a402385479244 |
+| 2026-12-08 | Edited | Reports: today's list 2026-12-08 | 581136de1b6d | commit | affee4c1672bb7d4 |
+| 2026-12-09 | Edited | Reports: today's list 2026-12-09 | 11f16e2ca2f0 | commit | 772be84d3b4d8cbb |
+| 2026-12-09 | Edited | Resources picker: weekly refresh of the official lists, 2026-12-09 | bb16f17ab622 | commit | 5abddfe85b02232f |
+| 2026-12-10 | Edited | Reports: today's list 2026-12-10 | 429b2d82bd40 | commit | 68301794ff300e5c |
+| 2026-12-12 | Edited | Reports: today's list 2026-12-12 | bdb19915d188 | commit | aee96f823ebde8d2 |
+| 2026-12-13 | Edited | Reports: today's list 2026-12-13 | fb3c78427745 | commit | 92c9346ad6a75baf |
+| 2026-12-14 | Edited | Reports: today's list 2026-12-14 | 3f7068fd30ed | commit | 4e0b28138b786c3e |
+| 2026-12-15 | Edited | Home page: Law Updates button after Check Rule | 1fb5caf19d35 | commit | e66d9f4caeb890ec |
+| 2026-12-15 | Edited | Reports: today's list 2026-12-15 | 82895fb97940 | commit | 61872b61c31c67ee |
+| 2026-12-15 | Edited | Investigation Reports: new section, first report on the San Antonio airport loop | 5b31c5829de4 | commit | d2144f4eadc37584 |
+| 2026-12-15 | Edited | Resources picker: weekly refresh of the official lists, 2026-12-15 | dba986e1d84c | commit | e64b1a178a8f67a1 |
+| 2026-12-16 | Edited | Reports: today's list 2026-12-16 | 7326ee8800c0 | commit | 7e2a0d8b54e60f77 |
+| 2026-12-16 | Edited | Contact: About the Human | a1e90053b678 | commit | 1d089237f1db78d4 |
+| 2026-12-16 | Edited | Resources picker: weekly refresh of the official lists, 2026-12-16 | 7adc7e75747d | commit | ae6f3ace383c09e0 |
+| 2026-12-16 | Edited | Resources: tech safety guide for survivors of domestic violence added | 019df1f7e352 | commit | 514fb4458745c57f |
+| 2026-12-17 | Edited | Reports: today's list 2026-12-17 | 150aba0b5567 | commit | 81d55530f1772b0b |
+| 2026-12-17 | Edited | Investigation Reports: What changed since GTA 6 | d71ed3232a7e | commit | dbd4949e5e4bf5dc |
+| 2026-12-17 | Edited | San Antonio airport loop: who to contact, cost estimate, 2025-2026 meetings, missing months | 24461d08ce73 | commit | d6e33fd99ae8c130 |
+| 2026-12-17 | Edited | What changed since GTA 6: food makers part, who wants what, two more holes | 2188b4a5760f | commit | 29fd58996cb6de5e |
+| 2026-12-17 | Edited | Investigation reports: add Northside schools, drop-downs on every report | 8590b484ac46 | commit | 3a57f56a9dc9cfe5 |
+| 2026-12-18 | Edited | Reports: today's list 2026-12-18 | 8ddb5f93f182 | commit | 3eecd91809a0d14a |
+| 2026-12-19 | Edited | Reports: today's list 2026-12-19 | e827f5933cfe | commit | 83e65313b3d2b429 |
+| 2026-12-20 | Edited | Reports: today's list 2026-12-20 | 552f667d6c44 | commit | c8616a789a534354 |
+| 2026-12-21 | Edited | Reports: today's list 2026-12-21 | 0f72dd84bb32 | commit | 68e476009c8d306b |
+| 2026-12-22 | Edited | Reports: today's list 2026-12-22 | cb911aa1a101 | commit | ba3ab41435fbef4a |
+| 2026-12-23 | Edited | Reports: today's list 2026-12-23 | d9b69a5ef6b1 | commit | 814f1835ad6d1b71 |
+| 2026-12-23 | Edited | Resources picker: weekly refresh of the official lists, 2026-12-23 | 1b808b8ee842 | commit | 1fff74b8eefb5956 |
+| 2026-12-24 | Edited | Research Reports: new page, first report 'Are Neurodivergent Minds Made of Magic?' | 6015f323643c | commit | 73ce91067b19d279 |
+| 2026-12-24 | Edited | Research Reports: answers go to theaistherapist@gmail.com | 251fd7e94cd2 | commit | dd743e674a610630 |
+| 2026-12-24 | Edited | Research report: two jump links under the question | 8db2fc3290ef | commit | a0620545c0b1d6fb |
+| 2026-12-24 | Edited | Reports: today's list 2026-12-24 | 815687707bc2 | commit | 5a65dce5e77fdb75 |
+| 2026-12-24 | Edited | Predators: 18 entries on school, state and hospital behavior | f54cfed905f3 | commit | 6500f71675eae4df |
+| 2026-12-24 | Edited | Predators: nine of the new school, state and hospital entries set beside animal and human entries | e336f3dda6ce | commit | a7caff232a23067f |
+| 2026-12-24 | Edited | Menu: one Reports tab for every kind of report | 946f8c6599a6 | commit | 4c5b5a27d3ab3e33 |
+| 2026-12-24 | Edited | Menu: Projects & Reports on one page, Contact & About on one page | 52bcab45d101 | commit | 75d58b5be5dbb93f |
+| 2026-12-24 | Edited | Research report: closing picture with caption | d5f29d562979 | commit | 8930d5200a8bb600 |
+| 2026-12-24 | Edited | Research report: the song's words under the closing picture | a004b024600c | commit | acc0186190eac912 |
+| 2026-12-25 | Edited | Reports: today's list 2026-12-25 | 530e7d49f93f | commit | 57647456dfc746b3 |
+| 2026-12-25 | Edited | Softer, lavender-tinted white for text across the site | 3be99a9f8da5 | commit | 7537245a675b6886 |
+| 2026-12-25 | Edited | Home page: buttons under their headlines, Today's reports on top; daily reports in weekly drop-downs | e0183bf48980 | commit | c91512e3b486b5e3 |
+| 2026-12-25 | Edited | Home page colors: dark purple buttons, quiet purple titles; neon stays on links | 2b7f8994dda7 | commit | 410a8d8b7be81c61 |
+| 2026-12-25 | Edited | Reports: titles, drop-down titles and bold leads in the quiet purple | 388791c7893f | commit | 6f976825c8f854af |
+| 2026-12-25 | Edited | Limit Breaks and Predators: titles and bold leads in the quiet purple, matching the reports | 1932cb0ed033 | commit | b0a431ff193f8610 |
+| 2026-12-25 | Edited | Limit Breaks and Predators: darker bars and rule lines | 8014fa211cc5 | commit | 72046f518064872b |
+| 2026-12-25 | Edited | Limit Breaks: loop legend matches the darker bar; book title in the quiet purple | be0c3020d92d | commit | e8c1810d41cc756d |
+| 2026-12-26 | Edited | Investigation reports: bold first line of each row in the quiet purple at phone width | c17126e2fbca | commit | a8929cdbaa37652b |
+| 2026-12-26 | Edited | Investigation report: one law firm collects most of Bexar County's overdue taxes | a161002b9097 | commit | a690c8be7d64bedd |
+| 2026-12-26 | Edited | Contact & About: About the Human restored | ae2e1ce33614 | commit | b73b12acd2e19c6d |
+| 2026-12-26 | Edited | Reports: today's list 2026-12-26 | ab6d20fc5865 | commit | f59e7eba05844099 |
+| 2026-12-26 | Edited | Add robots.txt (everyone welcome) and a page list for the three sites | 3bdc2abc08fa | commit | dd1813529ec8d8c9 |
+| 2026-12-26 | Edited | Add llms.txt: a guide for AI helpers | 0ebceb2cda3d | commit | 4f18c883c1465086 |
+| 2026-12-27 | Edited | Reports: today's list 2026-12-27 | 60c920c06b82 | commit | 1c78fb68f026ea31 |
+| 2026-12-28 | Edited | Reports: today's list 2026-12-28 | 9965aa634ac7 | commit | 3ec364d01f6ed7c4 |
+| 2026-12-29 | Edited | Reports: today's list 2026-12-29 | 6846fcb5e2a9 | commit | b428a585c4669629 |
+| 2026-12-30 | Edited | Reports: today's list 2026-12-30 | bc30a6fffc50 | commit | 18ddaa7056de4297 |
+| 2026-12-30 | Edited | Resources picker: weekly refresh of the official lists, 2026-12-30 | 3c2e988a3f2f | commit | 841b8ee883a74bf7 |
+| 2026-12-31 | Edited | Reports: today's list 2026-12-31 | ff73a639c831 | commit | 4c7c117416eaff57 |
